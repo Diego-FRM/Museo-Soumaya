@@ -1,0 +1,97 @@
+.hero {
+  background: url("https://i.guim.co.uk/img/static/sys-images/Guardian/Pix/pictures/2011/3/2/1299099577249/rodin-thinker-soumaya-007.jpg?width=465&dpr=1&s=none&crop=none") no-repeat center center;
+  background-size: cover;
+  height: 100vh; /* pantalla completa */
+  width: 100%;
+  position: relative;
+}
+
+/* Overlay oscuro */
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+/* Texto y contenido por encima */
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Navbar flotando sobre el hero */
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 3; /* encima del overlay */
+}
+
+.taller-img {
+  height: 325px;
+  object-fit: cover;
+}
+
+.bg-soumaya-light {
+  background-color: #e9f1f9;
+}
+
+.testimonio {
+  position: relative;
+  background: url('https://media.admagazine.com/photos/618a6734fb71c632cb92431e/1:1/w_2047,h_2047,c_limit/68472.jpg') no-repeat center center/cover;
+  min-height: 60vh;
+  z-index: 1;
+}
+
+.testimonio::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6); /* capa oscura */
+  z-index: -1; /* se queda detrás del contenido */
+}
+
+.img-final {
+  position: relative;
+  background: url('https://www.museo-soumaya.org/wp-content/uploads/2025/06/stylish-models-at-soumaya-museum-mexico-city-30115093.jpeg') no-repeat center center/cover;
+  min-height: 70vh;
+  z-index: 1;
+}
+
+.img-final::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6); /* capa oscura */
+  z-index: -1; /* se queda detrás del contenido */
+}
+
+.img-card {
+  height: 200px;
+  object-fit: cover;
+}
+
+#btnTop {
+  position: fixed;
+  bottom: 20px;   /* espacio desde abajo */
+  right: 20px;    /* espacio desde la derecha */
+  z-index: 99;    /* encima de todo */
+  width: 45px;
+  height: 45px;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
